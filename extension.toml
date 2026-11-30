@@ -12,7 +12,7 @@
 [extension]
 id = "gcal"
 name = "Google Calendar"
-version = "0.3.0"
+version = "0.3.1"
 publisher = "aurelio"
 summary = "Google Calendar for every agent: list calendars and events, find busy times, and make, change and delete events, with any number of Google accounts."
 node = ">=0.6,<1"
